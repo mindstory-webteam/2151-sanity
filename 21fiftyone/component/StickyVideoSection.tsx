@@ -8,7 +8,7 @@ import { SplitText } from "gsap/SplitText";
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 /* ─── Design tokens — defined locally in this file ─── */
-const FONTS = `@import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap');`;
+const FONTS = ``;
 
 const TOKENS = `
   :root {

@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import ReactLenis from "lenis/react";
+// smooth scrolling is provided site-wide by component/SmoothScroll.tsx
 import SplitText from "./Splittext";
 import RollButton from "./Rollbutton";
 
@@ -20,7 +20,7 @@ const PROJECTS = [
     category: "AI Campaign ",
     year: "2025",
     desc: "A campaign that dissolves the boundary between couture and computation. Every frame engineered to feel inevitable.",
-    video: "/videos/projects/Latest Ayyappa devotional _ ഏറ്റവും പുതിയ അയ്യപ്പഭക്തിഗാനം _ ചിന്മുദ്രാംഗി _ Chinmundranki _.mp4",
+    video: "/videos/projects/project-3.mp4",
     tag: "Film",
   },
   {
@@ -31,7 +31,7 @@ const PROJECTS = [
     category: "Editorial · Print",
     year: "2024",
     desc: "An editorial series that makes stillness speak. Analogue soul, digital precision — the paradox that defines luxury.",
-    video: "/videos/projects/Neramayi Kaalamayi _ Fr. Binoj Mulavarickal _ Jmymah & Gichu Joy _ Christmas Song 2025.mp4",
+    video: "/videos/projects/project-2.mp4",
     tag: "Editorial",
   },
   {
@@ -42,7 +42,7 @@ const PROJECTS = [
     category: "CGI · Motion",
     year: "2023",
     desc: "We turned a century of craft into a 60-second visual poem. The bottle never appeared once.",
-    video: "/videos/projects/video-3.webm",
+    video: "/videos/projects/project-1.mp4",
     tag: "CGI",
   },
 ];
@@ -150,9 +150,9 @@ export default function ProjectsSection() {
   );
 
   return (
-    <ReactLenis root>
+    <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         :root {
           --cream: #f2ede6;
@@ -597,6 +597,6 @@ export default function ProjectsSection() {
         </div>
 
       </section>
-    </ReactLenis>
+    </>
   );
 }

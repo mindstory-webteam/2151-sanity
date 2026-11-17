@@ -55,7 +55,7 @@ export default function StatsSection() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         :root {
           --cream:    #f2ede6;

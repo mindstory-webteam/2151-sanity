@@ -30,7 +30,7 @@ export default function Hero2() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         :root {
           --cream: #f2ede6;

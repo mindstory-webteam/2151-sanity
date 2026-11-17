@@ -7,7 +7,7 @@ export default function BreakTheMold() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Barlow:wght@300;400;600;700&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         .btm-bleed {
           position: relative;

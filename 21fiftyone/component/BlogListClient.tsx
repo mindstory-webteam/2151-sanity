@@ -40,7 +40,7 @@ export default function BlogListClient({ posts }: Props) {
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans">
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         :root {
           --cream:    #f2ede6;
@@ -324,7 +324,7 @@ export default function BlogListClient({ posts }: Props) {
         <section className="blog-hero">
           <video
             className="blog-hero-video"
-            src="/videos/video-3.webm"
+            src="/videos/video-3.mp4"
             autoPlay
             muted
             loop

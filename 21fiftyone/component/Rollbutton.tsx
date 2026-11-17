@@ -112,7 +112,7 @@ export default function RollButton({
         transition: "box-shadow 0.3s ease, background 0.25s ease",
       }}
     >
-      <style>{`@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap');`}</style>
+      <style>{``}</style>
 
       {/* Bug track */}
       <span style={{ position: "relative", display: "flex", alignItems: "center", width: 56, height: 38, flexShrink: 0, overflow: "hidden", marginRight: 2 }}>

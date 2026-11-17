@@ -235,7 +235,7 @@ export default function BugGarden() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@600&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         .bgd-wrap {
           position: relative;

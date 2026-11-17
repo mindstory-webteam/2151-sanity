@@ -15,7 +15,7 @@ if (typeof window !== "undefined") {
 /* ═══════════════════════════════════════════
    SINGLE VIDEO
 ═══════════════════════════════════════════ */
-const VIDEO_SRC = "/videos/video-1.webm";
+const VIDEO_SRC = "/videos/video-1.mp4";
 
 /* ═══════════════════════════════════════════
    BUG SVG
@@ -257,7 +257,7 @@ export default function Hero3() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
         *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
         :root { --cream:#f2ede6; --black:#0c0c0c; --red:#c8372d; }
 

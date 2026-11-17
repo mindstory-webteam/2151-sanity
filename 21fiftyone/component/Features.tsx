@@ -14,7 +14,7 @@ gsap.registerPlugin(ScrollTrigger);
    GLOBAL STYLES
 ════════════════════════════════════════════════════════ */
 const STYLES = `
-  @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap');
+  /* fonts: loaded once in app/layout.tsx */
 
   :root {
     --sv-cream: #f2ede6;
@@ -333,34 +333,34 @@ const ExploreBtn = () => (
 ════════════════════════════════════════════════════════ */
 const SERVICES = [
   {
-    id: "01", src: "/videos/banner/s-1.webm",
+    id: "01", src: "/videos/banner/s-1.mp4",
     title: "VISUAL PRODUCTION",
     desc: "We create brand videos, product visuals, campaign content, and social media video assets with a clear visual style. From idea to final edit, each output is planned for the platform where it will be used.",
     large: true,
   },
   {
-    id: "02", src: "/videos/banner/s-2.webm",
+    id: "02", src: "/videos/banner/s-2.mp4",
     title: "MOVIE PRODUCTION",
     desc: "We support short films, music-led stories, cinematic projects, and narrative video content with script development, direction, shoot planning, and post-production.",
     tall: true,
   },
   {
-    id: "03", src: "/videos/banner/s-3.webm",
+    id: "03", src: "/videos/banner/s-3.mp4",
     title: "CORPORATE FILMS",
     desc: "We create company profile videos, leadership videos, training videos, interview-led stories, and business presentation films that explain your brand in a professional way.",
   },
   {
-    id: "04", src: "/videos/banner/s-4.webm",
+    id: "04", src: "/videos/banner/s-4.mp4",
     title: "COMMERCIAL PRODUCTION",
     desc: "We produce ad films, product commercials, launch videos, digital ads, and campaign creatives for brands that need focused video content for marketing.",
   },
   {
-    id: "05", src: "/videos/banner/s-5.webm",
+    id: "05", src: "/videos/banner/s-5.mp4",
     title: "AI PRODUCTION",
     desc: "We use AI tools to support creative production, concept visuals, AI video anchors, product explainers, hybrid content, and faster campaign asset creation.",
   },
   {
-    id: "06", src: "/videos/banner/s-6.webm",
+    id: "06", src: "/videos/banner/s-6.mp4",
     title: "ENTERTAINMENT EVENTS",
     desc: "We cover and produce event visuals for launches, performances, brand experiences, cultural programs, corporate events, and digital event promotions.",
   },
@@ -451,7 +451,7 @@ const Features = () => {
 
         {/* ── Large hero card ── */}
         <BentoTilt className="sv-bento-large">
-          <video src={large.src} loop muted autoPlay className="sv-card-video" />
+          <video src={large.src} poster={large.src.replace("/banner/", "/posters/").replace(".mp4", ".webp")} loop muted autoPlay playsInline preload="metadata" className="sv-card-video" />
           <div className="sv-card-overlay" />
           <div className="sv-card-inner">
             <div>
@@ -468,7 +468,7 @@ const Features = () => {
 
           {/* Card 2 — tall left */}
           <BentoTilt className="sv-bento-cell tall">
-            <video src={gridCards[0].src} loop muted autoPlay className="sv-card-video" />
+            <video src={gridCards[0].src} poster={gridCards[0].src.replace("/banner/", "/posters/").replace(".mp4", ".webp")} loop muted autoPlay playsInline preload="metadata" className="sv-card-video" />
             <div className="sv-card-overlay" />
             <div className="sv-card-inner">
               <div>
@@ -482,7 +482,7 @@ const Features = () => {
 
           {/* Card 3 — top right */}
           <BentoTilt className="sv-bento-cell">
-            <video src={gridCards[1].src} loop muted autoPlay className="sv-card-video" />
+            <video src={gridCards[1].src} poster={gridCards[1].src.replace("/banner/", "/posters/").replace(".mp4", ".webp")} loop muted autoPlay playsInline preload="metadata" className="sv-card-video" />
             <div className="sv-card-overlay" />
             <div className="sv-card-inner">
               <div>
@@ -496,7 +496,7 @@ const Features = () => {
 
           {/* Card 4 — bottom right */}
           <BentoTilt className="sv-bento-cell">
-            <video src={gridCards[2].src} loop muted autoPlay className="sv-card-video" />
+            <video src={gridCards[2].src} poster={gridCards[2].src.replace("/banner/", "/posters/").replace(".mp4", ".webp")} loop muted autoPlay playsInline preload="metadata" className="sv-card-video" />
             <div className="sv-card-overlay" />
             <div className="sv-card-inner">
               <div>
@@ -515,7 +515,7 @@ const Features = () => {
 
           {/* Card 5 — AI Production */}
           <BentoTilt className="sv-bento-cell">
-            <video src={gridCards[3].src} loop muted autoPlay className="sv-card-video" />
+            <video src={gridCards[3].src} poster={gridCards[3].src.replace("/banner/", "/posters/").replace(".mp4", ".webp")} loop muted autoPlay playsInline preload="metadata" className="sv-card-video" />
             <div className="sv-card-overlay" />
             <div className="sv-card-inner">
               <div>
@@ -529,7 +529,7 @@ const Features = () => {
 
           {/* Card 6 — Entertainment Events */}
           <BentoTilt className="sv-bento-cell">
-            <video src={gridCards[4].src} loop muted autoPlay className="sv-card-video" />
+            <video src={gridCards[4].src} poster={gridCards[4].src.replace("/banner/", "/posters/").replace(".mp4", ".webp")} loop muted autoPlay playsInline preload="metadata" className="sv-card-video" />
             <div className="sv-card-overlay" />
             <div className="sv-card-inner">
               <div>

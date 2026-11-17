@@ -48,37 +48,37 @@ const SERVICES: ServiceItem[] = [
     tc: "00:01",
     title: "Visual Production",
     desc: "Brand videos, product visuals, campaign content and social media video assets with a clear visual style.",
-    video: "/videos/banner/s-1.webm",
+    video: "/videos/banner/s-1.mp4",
   },
   {
     tc: "00:02",
     title: "Movie Production",
     desc: "Short films, music-led stories, cinematic projects and narrative content with full production support.",
-    video: "/videos/banner/s-2.webm",
+    video: "/videos/banner/s-2.mp4",
   },
   {
     tc: "00:03",
     title: "Corporate Films",
     desc: "Company profile videos, leadership videos, training videos and interview-led business stories.",
-    video: "/videos/banner/s-3.webm",
+    video: "/videos/banner/s-3.mp4",
   },
   {
     tc: "00:04",
     title: "Commercial Production",
     desc: "Ad films, product commercials, launch videos and campaign creatives for marketing-focused brands.",
-    video: "/videos/banner/s-4.webm",
+    video: "/videos/banner/s-4.mp4",
   },
   {
     tc: "00:05",
     title: "AI Production",
     desc: "AI tools for creative production, concept visuals, AI video anchors and faster campaign assets.",
-    video: "/videos/banner/s-5.webm",
+    video: "/videos/banner/s-5.mp4",
   },
   {
     tc: "00:06",
     title: "Entertainment Events",
     desc: "Event visuals for launches, performances, brand experiences and cultural programs.",
-    video: "/videos/banner/s-6.webm",
+    video: "/videos/banner/s-6.mp4",
   },
 ];
 
@@ -105,7 +105,7 @@ const ServiceRow: React.FC<ServiceItem> = ({ tc, title, desc, video }) => {
       onBlur={pause}
     >
       <video className="service-video" ref={videoRef} muted loop playsInline preload="none">
-        <source src={video} type="video/webm" />
+        <source src={video} type="video/mp4" />
       </video>
       <div className="service-scrim"></div>
       <span className="tc">{tc}</span>
@@ -502,7 +502,7 @@ export default function Home() {
           playsInline
           poster="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop"
         >
-          <source src="/videos/banner/7011667_Film_Filming_1280x720.webm" type="video/webm" />
+          <source src="/videos/hero-1.mp4" type="video/mp4" />
         </video>
         <div className="hero-scrim"></div>
         <div className="container hero-grid">

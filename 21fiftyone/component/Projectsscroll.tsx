@@ -10,8 +10,8 @@ const projects = [
     category: "content creation",
     year: "2025",
     tags: ["Brand Experience", "Digital"],
-    video: "/videos/projects/video-3.webm",
-    poster: "",
+    video: "/videos/projects/project-1.mp4",
+    poster: "/videos/posters/project-1.webp",
   },
   {
     id: 2,
@@ -19,8 +19,8 @@ const projects = [
     category: "Officia music",
     year: "2025",
     tags: ["Brand Experience", "Digital"],
-    video: "/videos/projects/Neramayi Kaalamayi _ Fr. Binoj Mulavarickal _ Jmymah & Gichu Joy _ Christmas Song 2025.mp4",
-    poster: "",
+    video: "/videos/projects/project-2.mp4",
+    poster: "/videos/posters/project-2.webp",
   },
   {
     id: 3,
@@ -28,8 +28,8 @@ const projects = [
     category: "devotional music",
     year: "2024",
     tags: ["Interactive", "Luxury"],
-    video: "/videos/projects/Latest Ayyappa devotional _ ഏറ്റവും പുതിയ അയ്യപ്പഭക്തിഗാനം _ ചിന്മുദ്രാംഗി _ Chinmundranki _.mp4",
-    poster: "",
+    video: "/videos/projects/project-3.mp4",
+    poster: "/videos/posters/project-3.webp",
   },
 ] as const;
 
@@ -107,7 +107,7 @@ export default function ProjectsScroll() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,900;1,700;1,900&family=Barlow:wght@300;400;500;600&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         .ps-root, .ps-root *, .ps-root *::before, .ps-root *::after {
           box-sizing: border-box;

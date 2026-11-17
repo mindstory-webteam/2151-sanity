@@ -12,7 +12,7 @@ if (typeof window !== "undefined") {
    STYLES
 ════════════════════════════════════════════════════════ */
 const STYLES = `
-  @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap');
+  /* fonts: loaded once in app/layout.tsx */
 
   :root {
     --ab-cream: #f2ede6;
@@ -331,7 +331,7 @@ const About1 = () => {
           <video
             ref={videoRef}
             className="stone-video"
-            src="/videos/banner/0_Ladybug_Insect_1280x720.webm"
+            src="/videos/hero-2.mp4"
             autoPlay
             loop
             muted

@@ -253,7 +253,7 @@ const Portfolio = () => {
   return (
     <section className="pf" ref={sectionRef}>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
         :root { --cream:#f2ede6; --black:#0c0c0c; --red:#c8372d; --muted:#8a8480; --line:rgba(12,12,12,0.12); }
 
         .pf { width:100%; background:var(--cream); overflow:visible; position:relative; padding-bottom:120px; }

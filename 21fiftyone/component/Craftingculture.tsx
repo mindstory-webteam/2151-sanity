@@ -188,7 +188,7 @@ const SLIDES = [
     title: "CRAFTING\nCULTURE",
     subtitle:
       "Detroit — AI Production House in Paris, crafting culture for luxury brands. Print & Film. AI. 3D. CGI.",
-    video: "/videos/video-1.webm",
+    video: "/videos/video-1.mp4",
     poster:
       "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1200&q=90",
     thumbs: [
@@ -209,7 +209,7 @@ const SLIDES = [
     title: "PRINT\n&\nFILM",
     subtitle:
       "Where visual storytelling meets technical mastery. Every frame a statement.",
-    video: "/videos/video-2.webm",
+    video: "/videos/video-2.mp4",
     poster:
       "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1200&q=90",
     cursorDark: true,
@@ -225,7 +225,7 @@ const SLIDES = [
     title: "AI.\n3D.\nCGI.",
     subtitle:
       "Pushing the boundaries of image-making with next-gen tools & human vision.",
-    video: "/videos/video-3.webm",
+    video: "/videos/video-3.mp4",
     poster:
       "https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200&q=90",
     cursorDark: false,
@@ -241,7 +241,7 @@ const SLIDES = [
     title: "LUXURY\nBRANDS",
     subtitle:
       "Louis Vuitton. Hermès. Dom Pérignon. Chanel. We craft their culture.",
-    video: "/videos/video-1.webm",
+    video: "/videos/video-1.mp4",
     poster:
       "https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=1600&q=90",
     cursorDark: true,
@@ -256,7 +256,7 @@ const SLIDES = [
     subtitleColor: "#555",
     title: "PARIS\nPRODUCTION\nHOUSE",
     subtitle: "Detroit — Where artistry meets artifice. Where culture is made.",
-    video: "/videos/video-2.webm",
+    video: "/videos/video-2.mp4",
     poster:
       "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200&q=90",
     smallTitle: true,
@@ -386,7 +386,7 @@ export default function CraftingCulture() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,900;1,700;1,900&family=Barlow:wght@300;400;500;600&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         .cc-wrap *, .cc-wrap *::before, .cc-wrap *::after { box-sizing: border-box; margin: 0; padding: 0; }
         .cc-wrap { position: relative; height: 500vh; width: 100%; font-family: 'Barlow', sans-serif; }

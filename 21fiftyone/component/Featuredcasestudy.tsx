@@ -11,7 +11,7 @@ const CASE_STUDY = {
   titleBlack: "OUR",
   titleRed: "WORK",
   desc: "Redefining visual storytelling for a modern brand—through cinematic direction, refined aesthetics, and purposeful design.",
-  video: "/videos/video-2.webm",
+  video: "/videos/video-2.mp4",
   meta: [
     { label: "Client",    value: "Aethelgard Motors" },
     { label: "Industry",  value: "Luxury Automotive" },
@@ -44,7 +44,7 @@ export default function FeaturedCaseStudy() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         :root {
           --cream: #f2ede6;

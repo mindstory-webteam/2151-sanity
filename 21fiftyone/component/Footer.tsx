@@ -43,6 +43,16 @@ const NAV_COLS = [
     ],
   },
   {
+    heading: "Locations",
+    links: [
+      { label: "Palakkad",   href: "/locations/palakkad" },
+      { label: "Thrissur",   href: "/locations/thrissur" },
+      { label: "Calicut",    href: "/locations/calicut" },
+      { label: "Ernakulam",  href: "/locations/ernakulam" },
+      { label: "Trivandrum", href: "/locations/trivandrum" },
+    ],
+  },
+  {
     heading: "Policies",
     links: [
       { label: "Privacy Policy", href: "/privacy-policy" },
@@ -189,7 +199,7 @@ export default function Footer() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         .ft-footer {
           width: 100%;
@@ -246,7 +256,7 @@ export default function Footer() {
         /* ── CHANGED: inline row of icon-only buttons ── */
         .ft-socials-row { display: flex; flex-direction: row; gap: 10px; align-items: center; }
 
-        .ft-nav-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+        .ft-nav-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
         .ft-col-heading { font-size: 9px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: ${B.black}; margin: 0 0 24px; display: flex; align-items: center; gap: 10px; }
         .ft-col-heading::after { content: ''; flex: 1; height: 1px; background: ${B.red}; opacity: 0.25; }
         .ft-col-links { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; }

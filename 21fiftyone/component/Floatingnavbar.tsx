@@ -16,6 +16,7 @@ const NAV_LINKS = [
   { label: "ABOUT",    href: "/about"   },
   { label: "SERVICES", href: "/services"},
   { label: "STUDIO",   href: "/studio"  },
+  // { label: "LOCATIONS", href: "/locations" },
   { label: "CONTACT",  href: "/contact" },
    { label: "CAREERS",  href: "/careers" },
     { label: "BLOGS",  href: "/blog" },
@@ -730,7 +731,7 @@ export default function FloatingNavbar() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         @keyframes fnb-pulse {
           0%,100% { opacity:1; box-shadow:0 0 0 0 rgba(200,55,45,0.55); }

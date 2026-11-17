@@ -15,9 +15,9 @@ if (typeof window !== "undefined") {
    VIDEOS
 ═══════════════════════════════════════════ */
 const VIDEOS = [
-  "/videos/banner/7011667_Film_Filming_1280x720.webm",
-  "/videos/banner/0_Ladybug_Insect_1280x720.webm",
-  "/videos/banner/7011716_Filming_Directing_1280x720.webm",
+  "/videos/hero-1.mp4",
+  "/videos/hero-2.mp4",
+  "/videos/hero-3.mp4",
 ];
 const getVideo = (i: number) =>
   VIDEOS[((i % VIDEOS.length) + VIDEOS.length) % VIDEOS.length];
@@ -208,7 +208,7 @@ export default function Hero() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
         *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
         :root { --cream:#f2ede6; --black:#0c0c0c; --red:#c8372d; }
 

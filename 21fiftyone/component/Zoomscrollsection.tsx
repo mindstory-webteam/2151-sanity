@@ -120,7 +120,7 @@ export default function ZoomScrollSection() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Barlow:wght@300;400&display=swap');
+        /* fonts: loaded once in app/layout.tsx */
 
         .zs-wrap {
           position: relative;

@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
+import SmoothScroll from "@/component/SmoothScroll";
+import VideoManager from "@/component/VideoManager";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,6 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://21fiftyone.com"),
   title: "Video Production Company in Kozhikode, Kerala | 21Fiftyone",
   description: "Looking for a video production company in Kozhikode? 21Fiftyone creates cinematic brand videos, commercials, reels, and digital content in Kerala. Contact Us Now!",
    alternates: {
@@ -39,7 +42,9 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-        {/* Fonts used by Hero2, StatsSection, and the blog pages
+        {/* All brand fonts load here in ONE request (components no longer @import
+            their own copies, which blocked rendering many times per page).
+            Fonts used by Hero2, StatsSection, and the blog pages
             (Anton / Playfair Display / DM Sans). These were never
             actually loaded anywhere — this is why that text was
             rendering in a fallback system font. */}
@@ -50,7 +55,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700;800&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:ital,wght@0,700;0,900;1,700;1,900&display=swap"
           rel="stylesheet"
         />
       </head>
@@ -62,10 +67,11 @@ export default function RootLayout({
             a duplicate-handling conflict that triggered a dev-only
             "Encountered a script tag while rendering React component"
             warning. Placement here still lands it before hydration,
-            just without the warning. */}
+            just without the warning.
+            Now afterInteractive so GTM never blocks first paint. */}
         <Script
           id="gtm-script"
-          strategy="beforeInteractive"
+          strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -84,6 +90,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           />
         </noscript>
         {/* End Google Tag Manager (noscript) */}
+        <SmoothScroll />
+        <VideoManager />
         {children}
       </body>
     </html>
