@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { WHATSAPP_URL, WhatsAppIcon } from "./WhatsAppFloat";
 
 const B = {
   red: "#c8372d",
@@ -96,6 +97,11 @@ const SOCIAL_LINKS = [
       </svg>
     ),
   },
+  {
+    label: "WhatsApp",
+    href: WHATSAPP_URL,
+    icon: <WhatsAppIcon size={13} />,
+  },
 ];
 
 /* ─── internal SplitText (no external dep needed) ─── */
@@ -172,6 +178,8 @@ function SocialIconLink({ href, label, icon }: { href: string; label: string; ic
   return (
     <Link
       href={href}
+      target="_blank"
+      rel="noopener noreferrer"
       aria-label={label}
       onMouseEnter={() => setHov(true)}
       onMouseLeave={() => setHov(false)}

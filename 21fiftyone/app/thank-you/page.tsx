@@ -2,6 +2,7 @@
 
 import React, { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { WHATSAPP_NUMBER } from "@/component/WhatsAppFloat";
 
 /* =========================================================
    21FIFTYONE — THANK YOU PAGE
@@ -9,7 +10,6 @@ import { useSearchParams } from "next/navigation";
    ...
    ========================================================= */
 
-const WHATSAPP_NUMBER = "919999999999";
 const STUDIO_EMAIL = "hello@21fiftyone.com";
 
 const NEXT_STEPS = [

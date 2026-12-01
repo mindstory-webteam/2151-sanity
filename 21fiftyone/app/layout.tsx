@@ -4,6 +4,7 @@ import "./globals.css";
 import Script from "next/script";
 import SmoothScroll from "@/component/SmoothScroll";
 import VideoManager from "@/component/VideoManager";
+import WhatsAppFloat from "@/component/WhatsAppFloat";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -93,6 +94,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <SmoothScroll />
         <VideoManager />
         {children}
+        <WhatsAppFloat />
       </body>
     </html>
   );
