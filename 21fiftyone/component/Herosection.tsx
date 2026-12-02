@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, useCallback } from "react";
 import { motion } from "framer-motion";
 import React from "react";
 import Link from "next/link";
+import { HeroGifts } from "./christmas/Gifts";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -355,6 +356,9 @@ export default function Hero() {
               </span>
             </div>
           </div>
+
+          {/* Christmas gifts (only shows in season) */}
+          <HeroGifts />
 
           {/* ══ RIGHT PREVIEW ZONE ══ */}
           <div className="preview-zone" onMouseEnter={handleEnter} onMouseLeave={handleLeave} onClick={handleMiniClick}>

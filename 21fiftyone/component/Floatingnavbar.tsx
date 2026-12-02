@@ -11,6 +11,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { gsap } from "gsap";
 import { WHATSAPP_URL } from "./WhatsAppFloat";
+import LogoHat from "./christmas/LogoHat";
 
 const NAV_LINKS = [
   { label: "HOME",     href: "/"        },
@@ -233,7 +234,8 @@ function RollButton({
 
 function LogoMark({ logoSrc }: { logoSrc: string }) {
   return (
-    <Link href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", flexShrink: 0 }}>
+    <Link href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", flexShrink: 0, position: "relative" }}>
+      <LogoHat />
       <img
         src={logoSrc}
         alt="21Fiftyone logo"

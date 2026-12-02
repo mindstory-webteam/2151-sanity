@@ -1,5 +1,6 @@
 "use client";
 
+import { BugGiftDrop } from "./christmas/Gifts";
 import { useEffect, useRef, useState, useCallback } from "react";
 import React from "react";
 import SplitText from "./Splittext"; // ← external import
@@ -572,6 +573,7 @@ export default function BenefitSection() {
             </div>
           </div>
 
+          <BugGiftDrop side="left" palette={1} />
         </section>
       </div>
     </>

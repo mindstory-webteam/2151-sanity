@@ -5,6 +5,7 @@ import Script from "next/script";
 import SmoothScroll from "@/component/SmoothScroll";
 import VideoManager from "@/component/VideoManager";
 import WhatsAppFloat from "@/component/WhatsAppFloat";
+import FestiveLayer from "@/component/christmas/FestiveLayer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -95,6 +96,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <VideoManager />
         {children}
         <WhatsAppFloat />
+        {/* Christmas: on by itself 25 Nov – 6 Jan, see CHRISTMAS.md */}
+        <FestiveLayer />
       </body>
     </html>
   );

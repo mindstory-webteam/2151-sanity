@@ -1,5 +1,6 @@
 "use client";
 
+import { GiftRain } from "./christmas/Extras";
 import { useEffect, useRef, useState } from "react";
 import SplitText from "./Splittext";
 
@@ -479,6 +480,7 @@ export default function ProjectsScroll() {
       `}</style>
 
       <div className="ps-root">
+        <GiftRain />
 
         {/* ── BIG HEADING ── */}
         <div className="ps-heading-block">

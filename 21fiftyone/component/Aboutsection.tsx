@@ -1,5 +1,6 @@
 "use client";
 
+import { Baubles, GiftRain } from "./christmas/Extras";
 import { useEffect, useRef } from "react";
 import SplitText from "./Splittext"; // adjust path as needed
 import RollButton from "./Rollbutton";
@@ -739,6 +740,8 @@ export default function AboutSection() {
       `}</style>
 
       <section className="about" ref={sectionRef}>
+        <GiftRain />
+        <Baubles side="right" inset="5%" count={3} />
         <div className="about-inner">
 
           {/* Label row */}

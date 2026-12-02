@@ -1,5 +1,6 @@
 "use client";
 
+import { GiftRain } from "./christmas/Extras";
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import FloatingNavbar from "./Floatingnavbar";
@@ -48,6 +49,7 @@ export default function ServicesListClient({
 
   const body = (
     <div className="svl-wrap" ref={sectionRef}>
+      <GiftRain />
       <style>{`
         /* fonts: loaded once in app/layout.tsx */
 

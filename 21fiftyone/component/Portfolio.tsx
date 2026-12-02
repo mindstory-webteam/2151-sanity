@@ -1,5 +1,6 @@
 "use client";
 
+import { GiftRain } from "./christmas/Extras";
 import React, { useState, useRef, useEffect, useLayoutEffect, useMemo } from "react";
 import { ChevronLeft, ChevronRight, SlidersHorizontal, X, Tag, ChevronDown } from "lucide-react";
 import SplitText from "./Splittext";
@@ -252,6 +253,7 @@ const Portfolio = () => {
 
   return (
     <section className="pf" ref={sectionRef}>
+      <GiftRain />
       <style>{`
         /* fonts: loaded once in app/layout.tsx */
         :root { --cream:#f2ede6; --black:#0c0c0c; --red:#c8372d; --muted:#8a8480; --line:rgba(12,12,12,0.12); }

@@ -1,5 +1,6 @@
 "use client";
 
+import { BugGiftDrop } from "./christmas/Gifts";
 import { useState, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
 import gsap from "gsap";
@@ -559,6 +560,7 @@ const Features = () => {
         </div>
 
       </div>
+      <BugGiftDrop side="right" palette={0} inFlow />
     </section>
   );
 };

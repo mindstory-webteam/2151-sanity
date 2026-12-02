@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import SplitText from "./Splittext";
+import { BugGiftDrop } from "./christmas/Gifts";
+import { Baubles } from "./christmas/Extras";
 
 export default function BreakTheMold() {
   return (
@@ -260,6 +262,8 @@ export default function BreakTheMold() {
             </div>
           </div>
 
+          <BugGiftDrop side="left" inset="16%" palette={1} tone="dark" />
+          <Baubles side="right" inset="7%" />
         </div>
       </div>
     </>
